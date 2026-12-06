@@ -11,6 +11,7 @@ namespace Components
     public class StateDataComponent : BaseComponent  
     {
         private List<Entity> entitiesInCurrentState;
+        [NonSerialized]
         public ReadonlyList<Entity> EntitiesInCurrentState;
         private Queue<Entity> addQueue = new Queue<Entity>(256);
         private Queue<Entity> removeQueue = new Queue<Entity>(256);

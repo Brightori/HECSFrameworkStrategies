@@ -8,6 +8,7 @@ namespace Components
     [Documentation(Doc.Strategy, Doc.HECS, Doc.Counters, "here we cache counters when we needed from strategies")]
     public sealed class CacheCounterValuesComponent : BaseComponent, IDisposable
     {
+        [NonSerialized]
         public Dictionary<int, float> Values = new Dictionary<int, float>();
 
         public void Dispose()

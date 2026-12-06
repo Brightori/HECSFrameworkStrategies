@@ -14,7 +14,9 @@ namespace Components
         public int CurrentStrategyIndex;
         public int CurrentIteration;
 
+        [NonSerialized]
         public Stack<StateExit> ExitStateNodes = new Stack<StateExit>(3); //выход из текущего стейта, сеттим на входе в стейт
+        [NonSerialized]
         public Stack<DilemmaStrategyExit> DilemmaDecisionNodes = new Stack<DilemmaStrategyExit>(3); //выход из текущего стейта, сеттим на входе в стейт
 
         public void EnterState(SetStateNode node)
