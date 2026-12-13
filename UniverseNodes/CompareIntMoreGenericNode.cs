@@ -2,7 +2,7 @@
 
 namespace Strategies
 {
-    [Documentation(Doc.Strategy, "CompareIntGenericNode with two generic attributes")]
+    [Documentation(Doc.Strategy, "Compares two int values given by generic nodes: Positive when A is more than B (A > B), Negative otherwise. Next to CompareIntGenericNode (A == B) and CompareIntLessGenericNode (A < B); a counter against another counter, such as a full sack, needs no node of its own")]
     public class CompareIntMoreGenericNode : DilemmaDecision
     {
         [Connection(ConnectionPointType.In, "<int> A base")]
